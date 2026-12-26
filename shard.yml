@@ -1,0 +1,10 @@
+name: ara4694
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Fairs Curator — maker fairs curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4694, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4694:
+    main: src/main.cr
