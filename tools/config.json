@@ -1,0 +1,33 @@
+{
+ "n": 4694,
+ "name": "Maker Fairs Curator",
+ "function": "maker fairs curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "rail",
+ "port": 46940,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fair exhibits)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 V44 M96 96 V44 M14 44 L60 20 L106 44 M14 44 h92\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 96 V68 h32 v28 M60 20 v12\" stroke=\"#ffb703\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"38\" r=\"5\" fill=\"#ffb703\"/></svg>"
+}
